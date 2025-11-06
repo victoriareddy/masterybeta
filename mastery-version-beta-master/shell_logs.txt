@@ -1,0 +1,500 @@
+   28  echo "set history save on"
+   29  echo "set history save on" > ~/.gdbinit
+   30  cat ~/.gdbinit
+   31  ssh-keygen -t ed25519
+   32  cat /u/vreddy/.ssh/id_ed25519.pub
+   33  cd CS429
+   34  ls -l
+   35  mkdir CS429
+   36   ls -l
+   37  cd CS429
+   38  pwd
+   39  cd mastery-version-a-master
+   40  cd mastery-version-a-master
+   41  pwd
+   42  ls -la
+   43  cd ~/Downloads
+   44  cd ~/Desktop
+   45  whoami
+   46  pwd
+   47  ls -la
+   48  bash
+   49  ls -la
+   50  cd mastery-version-a-master
+   51  ls -l ~
+   52  cd ~/mastery-version-a-master
+   53  pwd
+   54  make
+   55  ./mini_ci
+   56  ./mini_ci testcases/basic_add.s
+   57  ./mini_ci testcases/basic_mul.s
+   58  ./mini_ci testcases/basic_add.s
+   59  make check
+   60  make cleab
+   61  make clean
+   62  make debug
+   63  gdb mini_ci
+   64  cd master-version-a-master
+   65  ls
+   66  ls -l
+   67  cd mastery-version-a-master
+   68  pwd
+   69  ls 
+   70  code README.md
+   71  code Makefile
+   72  make
+   73  make mini_ci
+   74  ls testcases
+   75  ./mini-ci basic_add.s
+   76  ./mini-ci/testcases/basic_add.s
+   77  ./mini_ci testcases/basic_add.s
+   78  make check
+   79  make clean
+   80  make debug
+   81  gdb mini_ci
+   82  code calculator.c
+   83  ./mini-ci basic_div.s
+   84  ./mini-ci testcases/basic_div.s
+   85  ./mini_ci testcases/basic_div.s
+   86  ./mini_ci testcases/basic_basic_mul.s
+   87  ./mini_ci_reference testcases/basic_add.s
+   88  ./mini_ci_reference testcases/basic_div.s
+   89  make check
+   90  ./mini_ci testcases/err_ops.s
+   91  make clean
+   92  make debug
+   93  gdb mini_ci
+   94  make
+   95  ./mini_ci testcases/err_ops.s
+   96  ./mini_ci_reference testcases/err_ops.s
+   97  check
+   98  make check
+   99  ./mini_ci testcases/err_ops2.s
+  100  make clean
+  101  make debug
+  102  gdb mini_ci
+  103  make clean
+  104  make 
+  105  ./mini_ci testcases/err_ops.s
+  106  ./mini_ci_reference testcases/err_ops.s
+  107  make check
+  108  history
+  109  history > shell_logs.txt
+  110  cat shell_logs.txt
+  111  ls
+  112  cat shell_logs.txt
+  113  gdb
+  114  y
+  115  ls
+  116  gdb
+  117  touch gdb_logs.txt
+  118  code gdb_logs.txt
+  119  code shell_logs.txt
+  120  git add . 
+  121  git status
+  122  cd..
+  123  pwd
+  124  cd ..
+  125  rm -rf mastery-version-a-master
+  126  git clone git@github.com:victoriareddy/masteryb.git
+  127  git clone git@github.com:victoriareddy/masteryb.git
+  128  rm -rf masteryb
+  129  git clone git@github.com:victoriareddy/masteryb.git
+  130  cd masteryb
+  131  ls -l
+  132  code .
+  133  pwd
+  134  code .
+  135  ls
+  136  code README.md
+  137  code Makefile
+  138  code mini_ci
+  139  ls -la
+  140  echo "set history save on" > ~/.gdbinit
+  141  cat ~/.gdbinit
+  142  make 
+  143  make mini_ci
+  144  check
+  145  ./mini_ci check
+  146  ./mini_ci
+  147  ls
+  148  testcases ls
+  149  ls testcases
+  150  ./mini_ci basic_add.s
+  151  make check
+  152  chmod +x mini_ci_reference
+  153  make check
+  154  make clean
+  155  make debug
+  156  gdb mini_ci
+  157  make 
+  158  make check
+  159  make clean
+  160  make debug
+  161  gdb mini_ci
+  162  make clean
+  163  make check
+  164  gdb mini_ci
+  165  make clean
+  166  make debug
+  167  gdb mini_ci
+  168  make clean
+  169  make debug
+  170  make check
+  171  history
+  172  history > shell_logs.txt
+  173  cat shell_logs.txt
+  174  touch gdb_logs.txt
+  175  gdb
+  176  31  b calculator.c:34   32  run testcases/multi_op_err2.s   33  p val_a   34  p* val_a   35  p val_b   36  p* val_b   37  p val_a->val   38  p val_b->val   39  q   40  show commands > gdb_logs.txt
+  177  code gdb_logs.txt
+  178  git add . 
+  179  git commit -m "done"
+  180  git push
+  181  cd ..
+  182  rm -rf masteryb
+  183  git clone git@github.com:victoriareddy/masteryc.git
+  184  cd masteryc
+  185  cd ..
+  186  touch `~/.gdbinit
+  187  set history save on
+  188  cd masteryc
+  189  ls
+  190  cd mastery-version-c-master
+  191  ls
+  192  ls testcases
+  193  code README.md
+  194  code Makefile
+  195  make 
+  196  make check
+  197  make clean
+  198  make debug
+  199  gdb mini_ci
+  200  ./mini_ci testcases/err_ops.s
+  201  ./mini_ci_reference testcases/err_ops.s
+  202  chmod +x mini_ci_reference
+  203  ./mini_ci_reference testcases/err_ops.s
+  204  make check
+  205  make clean
+  206  make chech
+  207  make check
+  208  gdb mini_ci
+  209  make clean
+  210  make all
+  211  make debug
+  212  gdb mini_ci
+  213  code calculator.c
+  214  gdb mini_ci
+  215  make testcases/basic_add.s
+  216  make check
+  217  ./mini_ci testcases/basic_add.s
+  218  ./mini_ci_reference testcases/basic_add.s
+  219  make clean
+  220  make debug
+  221  gdb mini_ci
+  222  make check testcases/basic_add.s
+  223  make clean
+  224  make check
+  225  cd shared-repo-version-c
+  226  pwd
+  227  cd shared-repo-version-c-victoriareddy
+  228  ls 
+  229  code README.md
+  230  code Makefile
+  231  ls
+  232  ls testcases
+  233  code reorder.c
+  234  make 
+  235  trex
+  236  spinosaurus
+  237  make trex
+  238  make spinosaurus
+  239  make raptor
+  240  make spinosaurus
+  241  make trike
+  242  gdb orderlogs
+  243  ./oldlogs testcases/all_new
+  244  ./orderlogs testcases/all_new
+  245  make spinosaurus
+  246  make trike
+  247  gdb orderlogs
+  248  gdb /orderlogs
+  249  ls
+  250  ls -a
+  251  make stego
+  252  make spinosaurus
+  253  make trike
+  254  gdb orderlogs
+  255  ./trie_ref
+  256  ./trie
+  257  ./orderlogs
+  258  ls -a
+  259  touch shell_logs.txt
+  260  ./bin
+  261  make orderlogs
+  262  make /orderlogs
+  263  make trex
+  264  make trex
+  265  cd shared-repo-version-c-victoriareddy
+  266  make trex
+  267  ls
+  268  ls testcases
+  269  make spinosaurus
+  270  cd shared-repo-version-c-victoriareddy
+  271  ls 
+  272  ls testcases
+  273  make trex
+  274  make spinosaurus
+  275  make raptor
+  276  make ./orderlogs
+  277  gdb ./orderlogs testcases/single_new
+  278  history
+  279  history > shell_logs.txt
+  280  cat shell_logs.txt
+  281  gdb
+  282  gdb base_name
+  283  code shell_logs.txt
+  284  git add . 
+  285  git commit -m ""
+  286  git commit -m "somehow couldn't find name of executable"
+  287  git push
+  288  cd ..
+  289  rm -rf shared-repo-version-c
+  290  rm -rf shared-repo-version-c-victoriareddy
+  291  pwd
+  292  ls
+  293  make 
+  294  cd masteryc
+  295  cd mastery-version-c-master
+  296  make 
+  297  make check
+  298  make clean
+  299  make debug
+  300  gdb mini_ci
+  301  make clean
+  302  make check
+  303  make clean
+  304  make check
+  305  git clone git@github.com:CS429-FA2025/shared-repo-version-c-victoriareddy.git
+  306  cd shared-repo-version-c-victoriareddy
+  307  pwd
+  308  ls
+  309  git remote -v
+  310  git clone https://github.com/CS429-FA2025/se-lab-victoria.git
+  311  ls
+  312  code Makefile
+  313  code srrc
+  314  code src
+  315  code hw_elts.c
+  316  ls
+  317  cd src
+  318  ls
+  319  cd base
+  320  ls
+  321  cd he_elts.c
+  322  code hw_elts.c
+  323  pwd
+  324  ./test_hw
+  325  cd src
+  326  ls
+  327  cs base
+  328  cd base
+  329  ls
+  330  make
+  331  make clean
+  332  make 
+  333  code Makefile
+  334  ./bin/test-hw -a
+  335  cd ..
+  336  cd ..
+  337  ./bin/test-hw -a
+  338  make
+  339  make test-hw
+  340  ./bin/test-hw -r 
+  341  ls Makefile
+  342  make test-hw
+  343  make
+  344  ./bin/test-hw 
+  345  cd ..
+  346  ./bin/test-hw 
+  347  cd se-lab-victoriareddy
+  348  ls
+  349  cd se-lab-victoria
+  350  ls
+  351  cd bin
+  352  ./bin/test-hw
+  353  ls test-hw
+  354  cd testcases
+  355  cd ..
+  356  cd testcases
+  357  ls
+  358  make week1
+  359  cd ..
+  360  make week1
+  361  make clean
+  362  make 
+  363  make clean
+  364  make 
+  365  make 
+  366  make clean
+  367  make week1
+  368  ./bin/test-hw
+  369  ./bin/test-hw -a
+  370  ./bin/test-hw -h
+  371  ./bin/test-hw -v 1
+  372  ./bin/test-hw -v 2
+  373  make clean
+  374  make week1
+  375  ./bin/test-hw -v 1
+  376  ./bin/test-hw -v 2
+  377  make clean
+  378  make week1
+  379  ./bin/test-hw -v
+  380  ./bin/test-hw -v 1
+  381  make clean
+  382  make week1
+  383  ./bin/test-hw -v 1
+  384  make clean
+  385  make week1
+  386  ./bin/test-hw -v 1
+  387  ./bin/test-hw -v 2
+  388  make clean
+  389  make week1
+  390  ./bin/test-hw -v 1
+  391  ./bin/test-hw -v 2
+  392  make clean
+  393  make week1
+  394  ./bin/test-hw -v
+  395  ./bin/test-hw -v 1
+  396  git add . 
+  397  git commit -m "l"
+  398  git push
+  399  cd mastery-version-a-master
+  400  pwd
+  401  ls
+  402  ls -a
+  403  pwd
+  404  touch ~/.gdbinit
+  405  ls
+  406  ls -a
+  407  echo "set history save on" > ~/.gdbinit
+  408  cat ~/.gdbinit
+  409  brew install gdb
+  410  pwd
+  411  cd mastery-version-a-master
+  412  git clone git@github.com:victoriareddy/mastery-a.git
+  413  make
+  414  pwd
+  415  make
+  416  ls
+  417  git clone git@github.com:victoriareddy/mastery-a.git
+  418  cd master-a
+  419  cd mastery-a
+  420  pwd 
+  421  bash
+  422  make 
+  423  make stitch
+  424  stitch
+  425  make stitch
+  426  ls
+  427  cd mastery-version-alpha-master
+  428  make stitch
+  429  make cobra
+  430  ./bin/second_trie
+  431  ./second_trie
+  432  make pleakley
+  433  make nani
+  434  ./bin/second_trie ih
+  435  ./bin/second_trie -h
+  436  ls
+  437  cd testcases
+  438  ls
+  439  cd .. 
+  440  ./bin/second_trie 
+  441  ./bin/second_trie testcases/no-find.in
+  442  ./bin_second_trie -w testcases/no-find.in
+  443  ./bin/second_trie -w testcases/no-find.in
+  444  make cobra
+  445  make lilo
+  446  gdb bin/second_trie
+  447  make cobra
+  448  make stitch
+  449  make pleakley
+  450  make nani
+  451  gdb testcases/no-find.in
+  452  maek cobra
+  453  make cobra
+  454  make lilo
+  455  gdb bin/second_trie
+  456  ./bin/second_trie
+  457  ./bin/second_trie -w testcases/no-find.in
+  458  make cobra
+  459  make lilo
+  460  make nani
+  461  make pleakley
+  462  make nani
+  463  make cobra
+  464  make lilo
+  465  make pleakley
+  466  make nani
+  467  ./trie_ref -w testcases/no-find.in
+  468  gdb bin/second_trie
+  469  chmod +x ./trie_ref
+  470  ./trie_ref -w testcases/easy.in      
+  471  make nani
+  472  make cobra
+  473  make lilo
+  474  make pleakley
+  475  make nani
+  476  gdb bin/second_trie 
+  477  third_trie -w testcases/no-find.in
+  478  make nani
+  479  ./bin/second_trie -w testcases/no-find.in
+  480  ./bin/third_trie -w testcases/no-find.in
+  481  trie_ref -w testcases/no-find.in
+  482  make cobra
+  483  make lilo
+  484  make pleakley
+  485  make nani
+  486  history
+  487  echo history > shell_logs.txt
+  488  cat shell_logs.txt
+  489  history > shell_logs.txt
+  490  cat shell_logs.txt
+  491  ls
+  492  git add . 
+  493  git commit -m "p"
+  494  git push
+  495  cd.. 
+  496  pwd
+  497  cd ..
+  498  cd ..
+  499  rm -rf mastery-version-alpha-master
+  500  make moana
+  501  make hei
+  502  make tamatoa
+  503  chmod +x ./trie_ref
+  504  make halo
+  505  make nalo
+  506  make hei
+  507  make tamatoa
+  508  ./bin/second_trie -w testcases/dinosaurs.in
+  509  ./bin/second_trie -f testcases/dinosaurs.in
+  510  gdb bin/second_trie
+  511  make nano
+  512  make nalo
+  513  make maui
+  514  make hei
+  515  make tamatoa
+  516  ./bin/second_trie -f testcases/dinosaurs.in
+  517  make hei
+  518  make hei
+  519  make tamatoa
+  520  ./bin/second_trie -f testcases/dinosaurs.in
+  521  ./bin/trie_ref -f testcases/dinosaurs.in
+  522  trie_ref -f testcases/dinosaurs.in
+  523  ./bin/second_trie -f testcases/dinosaurs.in > input.txt
+  524  cat input.txt
+  525  trie_ref -f testcases/dinosaurs.in > ref.txt
+  526  diff input.txt ref.txt
+  527  history > shell_logs.txt
